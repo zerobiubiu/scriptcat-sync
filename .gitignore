@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.exe
+scriptcat-sync
+scriptcat-sync.exe
+*.log
+*.err
+.DS_Store

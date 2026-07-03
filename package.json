@@ -1,0 +1,19 @@
+{
+    "name": "scriptcat-sync",
+    "version": "0.1.0",
+    "description": "ScriptCat 脚本同步守护进程:监听 .user.js 文件变更,通过 WebSocket 广播给 ScriptCat 浏览器扩展。跨编辑器,一次启动,实时同步。",
+    "type": "module",
+    "module": "dist/index.js",
+    "bin": "dist/index.js",
+    "scripts": {
+        "dev": "bun run src/index.ts",
+        "build": "bun build src/index.ts --outfile dist/index.js",
+        "build:exe": "bun build --compile --target=bun-windows-x64 src/index.ts --outfile dist/scriptcat-sync",
+        "start": "bun run dist/index.js"
+    },
+    "dependencies": {},
+    "devDependencies": {
+        "bun-types": "latest"
+    },
+    "license": "MIT"
+}

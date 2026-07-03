@@ -1,0 +1,20 @@
+[
+    {
+        "label": "scriptcat-sync",
+        "command": "bun run dist/index.js .",
+        "use_new_terminal": false,
+        "allow_concurrent_runs": false,
+        "reveal": "no_focus",
+        "hide": "never",
+        "save": "none"
+    },
+    {
+        "label": "scriptcat-sync (单文件)",
+        "command": "bun run dist/index.js -f $ZED_FILE",
+        "use_new_terminal": false,
+        "allow_concurrent_runs": false,
+        "reveal": "no_focus",
+        "hide": "never",
+        "save": "none"
+    }
+]
