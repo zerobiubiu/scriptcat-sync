@@ -7,7 +7,7 @@
     "bin": "dist/index.js",
     "scripts": {
         "dev": "bun run src/index.ts",
-        "build": "bun build src/index.ts --outfile dist/index.js",
+        "build": "bun build src/index.ts --outfile dist/index.js --minify",
         "build:exe": "bun build --compile --target=bun-windows-x64 src/index.ts --outfile dist/scriptcat-sync",
         "start": "bun run dist/index.js"
     },
